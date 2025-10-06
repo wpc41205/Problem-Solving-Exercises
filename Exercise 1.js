@@ -7,8 +7,12 @@
 //         - ถ้าไม่ใช่ ให้ return `false`
 
 function isEvenNumber(num) {
-   //Start Coding Here
-};
+    if (num % 2 === 0) {
+        return true;
+    } else {
+        return false;
+    }
+}
 
 let result1 = isEvenNumber(4);
 console.log(result1); // true
