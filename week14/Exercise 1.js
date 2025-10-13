@@ -7,11 +7,11 @@
 //         - ถ้าไม่ใช่ ให้ return `false`
 
 function isEvenNumber(num) {
-    if (num % 2 === 0) {
-        return true;
-    } else {
-        return false;
-    }
+  if(num % 2 === 0){
+    return true
+  }else{
+    return false
+  }
 }
 
 let result1 = isEvenNumber(4);

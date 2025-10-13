@@ -7,7 +7,11 @@
 //     - Palindrome คือคำที่อ่านจากหน้าไปหลังหรือหลังไปหน้าก็ได้คำเดียวกัน เช่น `“madam”`, `“racecar”`
 
 function isPalindrome(word) {
-   //Start Coding Here
+   if(word.split('').reverse().join('') === word){
+      return true }
+   else{
+      return false
+   };
 };
 
 let result1 = isPalindrome("madam");
